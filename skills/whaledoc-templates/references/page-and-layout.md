@@ -68,7 +68,7 @@ Only these properties are read, in the `style` attribute. Everything else is dro
 | `text-align` | `p`, `h1` to `h3` | `left` (the default), `center`, `right`, `justify` |
 | `color` | `span`, or `p` and `h1` to `h3` | `#rgb`, `#rrggbb`, `#rrggbbaa`, `rgb(r, g, b)`, `rgba(r, g, b, a)`. Colour names are dropped |
 | `font-size` | as `color` | points only: `12pt`, `10.5pt`. `px`, `em` and `%` are dropped |
-| `font-family` | as `color` | the first name must be one of Arial, Times New Roman, Roboto, Open Sans, Lato, Montserrat, Inter, Poppins |
+| `font-family` | as `color` | the first name must be one of the fonts in `fonts.md` |
 | `font-weight` | `span`, or a block's text | `bold`, `bolder` or 700 and up becomes bold |
 | `font-style` | as `font-weight` | `italic` or `oblique` becomes italic |
 | `text-decoration` | as `font-weight` | `underline` and `line-through` |
