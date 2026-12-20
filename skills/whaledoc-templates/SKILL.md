@@ -15,6 +15,7 @@ what is kept. **Write only what this skill lists, and the template comes out as 
 
 Reference files, read them when the template needs the detail:
 - `references/page-and-layout.md`: every element, style, table and picture rule, and all that is dropped.
+- `references/fonts.md`: the 102 fonts a template can use, and which suit what.
 - `references/placeholders.md`: the full placeholder syntax, formats, conditions, loops and reserved names.
 - `references/examples.md`: three complete templates with their data (offer letter, invoice, certificate).
 
@@ -60,7 +61,7 @@ Text without a style is Arial 11 pt in dark grey (`#111827`). Styles go **inline
 
 | What | Write | Never |
 |---|---|---|
-| Font | `font-family: Montserrat`. The first name must be one of Arial, Times New Roman, Roboto, Open Sans, Lato, Montserrat, Inter, Poppins | Any other font, or a list starting with one (`Helvetica, Arial`) |
+| Font | `font-family: Montserrat`. The first name must be one of the 102 fonts in `references/fonts.md`, such as Arial, Times New Roman, Inter or Lora | Any other font, or a list starting with one (`Helvetica, Arial`) |
 | Size | Points: `font-size: 12pt`, `10.5pt` | `px`, `em`, `rem`, `%` |
 | Colour | `color: #1D4ED8`, `rgb(29, 78, 216)` | Colour names (`red`, `navy`) |
 | Bold, italic | `<strong>`, `<em>`, or `font-weight: bold`, `font-style: italic` | |
@@ -210,7 +211,7 @@ template is changed in Word and uploaded again in the app.
 - **Web-page habits.** `<style>` blocks, classes, `margin`, `padding`, `border`, `float`, `position`, `display`,
   flexbox and grid are all dropped.
 - **Wrong units.** `font-size: 16px` is dropped. Write `12pt`.
-- **Fonts not on the list.** Helvetica, Calibri, Georgia and system fonts are dropped.
+- **Fonts not in `references/fonts.md`.** Helvetica, Calibri, Georgia and system fonts are dropped.
 - **Colour names.** Write the code.
 - **Other template languages.** WhaleDoc is not Jinja or Liquid: no `{% for %}`, `{% if %}` or `{{ x|filter(arg) }}`.
   Blocks are `{{#if}}` and `{{#each}}`, and filter arguments follow a colon.
@@ -230,7 +231,7 @@ Go through your HTML once:
 
 1. Every style is inline, and each property is one of: `text-align`, `color`, `font-size`, `font-family`,
    `font-weight`, `font-style`, `text-decoration`, `background-color`, `line-height`.
-2. Every font is on the list of eight, every size is in points, every colour is a code.
+2. Every font is in `references/fonts.md`, every size is in points, every colour is a code.
 3. Margins, header and footer are in the page setup, nowhere else.
 4. Side-by-side content is a table without borders.
 5. Alignment in cells and list items is on a paragraph inside them.
